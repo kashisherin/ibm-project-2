@@ -1,0 +1,501 @@
+employee_id,name,age,years_experience,education,department,skills_count,salary
+EMP001,Employee_1,60,38,High School,Operations,0,108009.48
+EMP002,Employee_2,48,28,Bachelor,Marketing,4,110634.2
+EMP003,Employee_3,37,14,Master,Marketing,3,108693.16
+EMP004,Employee_4,35,7,Associate,Marketing,4,65573.55
+EMP005,Employee_5,42,20,High School,HR,7,82709.45
+EMP006,Employee_6,66,38,High School,Operations,3,110039.41
+EMP007,Employee_7,44,18,High School,Operations,3,82761.76
+EMP008,Employee_8,45,22,Master,Marketing,2,113577.41
+EMP009,Employee_9,32,10,PhD,Sales,6,130303.42
+EMP010,Employee_10,39,10,High School,Marketing,2,67296.55
+EMP011,Employee_11,47,23,Associate,Finance,2,99959.29
+EMP012,Employee_12,59,35,High School,Marketing,4,112422.64
+EMP013,Employee_13,61,39,High School,Marketing,4,132609.26
+EMP014,Employee_14,51,23,Master,Marketing,5,123078.7
+EMP015,Employee_15,25,2,Associate,Sales,7,58933.44
+EMP016,Employee_16,45,21,Associate,Finance,5,104638.61
+EMP017,Employee_17,24,1,Associate,IT,0,49410.44
+EMP018,Employee_18,47,23,Bachelor,IT,7,117705.24
+EMP019,Employee_19,55,29,Associate,Finance,7,123120.88
+EMP020,Employee_20,65,37,Bachelor,Sales,8,147377.54
+EMP021,Employee_21,27,1,Associate,Marketing,8,57057.13
+EMP022,Employee_22,44,20,Master,Marketing,1,107075.92
+EMP023,Employee_23,61,32,Bachelor,Finance,1,128755.08
+EMP024,Employee_24,40,11,High School,Marketing,2,63224.58
+EMP025,Employee_25,47,21,Bachelor,HR,0,91612.33
+EMP026,Employee_26,53,24,Master,Finance,3,135672.7
+EMP027,Employee_27,50,26,PhD,Sales,3,151399.54
+EMP028,Employee_28,49,27,Bachelor,Operations,8,124998.29
+EMP029,Employee_29,41,15,Bachelor,Finance,8,102942.55
+EMP030,Employee_30,35,14,PhD,IT,8,136943.6
+EMP031,Employee_31,30,2,Bachelor,IT,6,76636.6
+EMP032,Employee_32,65,36,High School,IT,1,115128.9
+EMP033,Employee_33,35,6,PhD,Marketing,4,106961.84
+EMP034,Employee_34,40,20,Associate,HR,3,75750.11
+EMP035,Employee_35,33,8,Bachelor,Finance,7,96034.29
+EMP036,Employee_36,64,38,High School,Finance,1,126422.51
+EMP037,Employee_37,44,17,High School,IT,5,90532.82
+EMP038,Employee_38,32,3,Associate,Finance,4,68030.25
+EMP039,Employee_39,52,24,Master,IT,1,123574.17
+EMP040,Employee_40,34,13,Associate,Finance,0,73035.99
+EMP041,Employee_41,37,8,Associate,IT,7,69425.24
+EMP042,Employee_42,46,25,Associate,Sales,1,85534.27
+EMP043,Employee_43,25,1,Bachelor,IT,6,68186.93
+EMP044,Employee_44,43,19,PhD,Operations,8,149391.24
+EMP045,Employee_45,52,27,Bachelor,Finance,8,124560.26
+EMP046,Employee_46,28,6,Bachelor,Sales,7,66342.84
+EMP047,Employee_47,34,7,Master,Marketing,8,100813.34
+EMP048,Employee_48,54,34,Bachelor,Sales,1,138318.59
+EMP049,Employee_49,38,13,High School,Sales,5,76989.61
+EMP050,Employee_50,39,16,Associate,Finance,3,92943.66
+EMP051,Employee_51,55,35,Associate,Finance,3,127950.59
+EMP052,Employee_52,65,39,Associate,Finance,4,130028.71
+EMP053,Employee_53,31,3,Bachelor,Marketing,2,56746.44
+EMP054,Employee_54,24,1,Master,IT,0,75416.23
+EMP055,Employee_55,28,5,Associate,HR,7,57957.72
+EMP056,Employee_56,28,3,Bachelor,Marketing,4,66424.14
+EMP057,Employee_57,50,28,Bachelor,Marketing,2,118146.62
+EMP058,Employee_58,42,17,Associate,Sales,6,87090.81
+EMP059,Employee_59,51,25,Master,Marketing,6,133248.58
+EMP060,Employee_60,62,33,Bachelor,Operations,0,116123.55
+EMP061,Employee_61,38,9,Associate,HR,8,75191.2
+EMP062,Employee_62,57,35,Bachelor,HR,1,121931.84
+EMP063,Employee_63,39,13,Bachelor,HR,4,79820.85
+EMP064,Employee_64,52,30,Bachelor,Finance,4,131346.47
+EMP065,Employee_65,35,14,Bachelor,Sales,7,94032.31
+EMP066,Employee_66,36,7,Bachelor,IT,7,85065.67
+EMP067,Employee_67,36,13,Master,Sales,6,110790.53
+EMP068,Employee_68,49,22,High School,Finance,6,102563.92
+EMP069,Employee_69,67,39,Associate,Marketing,5,128652.16
+EMP070,Employee_70,46,20,High School,Marketing,5,81882.42
+EMP071,Employee_71,35,15,Master,HR,8,109895.89
+EMP072,Employee_72,39,17,Associate,Finance,5,98241.36
+EMP073,Employee_73,51,23,Master,Finance,1,121590.29
+EMP074,Employee_74,45,25,Bachelor,IT,1,115677.47
+EMP075,Employee_75,52,24,Master,Finance,4,128009.08
+EMP076,Employee_76,67,40,PhD,IT,3,184646.11
+EMP077,Employee_77,48,28,Master,Finance,1,140939.32
+EMP078,Employee_78,39,14,Master,Marketing,2,103098.33
+EMP079,Employee_79,24,0,Bachelor,Marketing,6,62115.02
+EMP080,Employee_80,49,24,Bachelor,Marketing,7,116378.9
+EMP081,Employee_81,35,6,Associate,IT,5,74881.86
+EMP082,Employee_82,32,8,High School,Marketing,4,64961.76
+EMP083,Employee_83,48,23,Bachelor,HR,0,92648.75
+EMP084,Employee_84,24,0,Bachelor,HR,7,61837.03
+EMP085,Employee_85,31,7,Associate,Operations,2,65660.17
+EMP086,Employee_86,46,23,Bachelor,IT,5,124495.49
+EMP087,Employee_87,32,10,Master,Marketing,2,91973.94
+EMP088,Employee_88,38,16,Bachelor,Marketing,6,100289.42
+EMP089,Employee_89,30,7,Bachelor,HR,6,78672.4
+EMP090,Employee_90,62,34,Master,IT,8,150937.98
+EMP091,Employee_91,55,34,PhD,IT,4,177910.39
+EMP092,Employee_92,60,32,Bachelor,Operations,7,122174.08
+EMP093,Employee_93,24,4,Master,Finance,7,102544.93
+EMP094,Employee_94,58,38,PhD,HR,0,162526.6
+EMP095,Employee_95,64,40,PhD,Finance,4,186277.88
+EMP096,Employee_96,52,27,High School,Marketing,2,109734.17
+EMP097,Employee_97,31,6,Bachelor,IT,0,70493.72
+EMP098,Employee_98,30,8,Associate,Finance,3,73913.27
+EMP099,Employee_99,33,7,High School,Marketing,7,71157.39
+EMP100,Employee_100,39,11,Bachelor,Operations,2,81809.02
+EMP101,Employee_101,62,33,Bachelor,HR,1,123910.49
+EMP102,Employee_102,59,32,Master,HR,8,141584.35
+EMP103,Employee_103,47,22,High School,HR,4,86584.71
+EMP104,Employee_104,50,23,Master,Marketing,6,134504.68
+EMP105,Employee_105,60,36,Bachelor,HR,1,119320.23
+EMP106,Employee_106,61,34,Bachelor,Finance,8,144485.61
+EMP107,Employee_107,68,39,PhD,Sales,8,185991.27
+EMP108,Employee_108,44,21,Bachelor,Sales,3,102520.7
+EMP109,Employee_109,55,26,Associate,Finance,3,108649.27
+EMP110,Employee_110,61,34,Master,Operations,5,146592.42
+EMP111,Employee_111,29,0,Associate,Marketing,5,59179.03
+EMP112,Employee_112,55,34,High School,Finance,0,117295.83
+EMP113,Employee_113,60,36,Master,IT,8,158157.05
+EMP114,Employee_114,41,13,Associate,Operations,1,67261.56
+EMP115,Employee_115,25,2,Master,IT,4,83520.12
+EMP116,Employee_116,25,0,Associate,IT,8,67418.03
+EMP117,Employee_117,24,4,Master,IT,3,87905.31
+EMP118,Employee_118,53,25,Associate,Marketing,2,93975.05
+EMP119,Employee_119,33,13,PhD,IT,6,131311.81
+EMP120,Employee_120,62,38,Master,IT,5,163755.97
+EMP121,Employee_121,49,26,High School,IT,7,104690.57
+EMP122,Employee_122,30,8,Bachelor,IT,2,72356.97
+EMP123,Employee_123,39,14,PhD,Marketing,4,134954.13
+EMP124,Employee_124,35,14,Bachelor,Marketing,3,80607.35
+EMP125,Employee_125,47,25,High School,HR,3,87704.89
+EMP126,Employee_126,36,12,Bachelor,Finance,3,94660.64
+EMP127,Employee_127,59,31,Bachelor,Marketing,7,126137.86
+EMP128,Employee_128,59,38,Bachelor,IT,5,143125.45
+EMP129,Employee_129,60,31,Bachelor,HR,2,117884.19
+EMP130,Employee_130,30,3,Bachelor,Operations,4,53041.39
+EMP131,Employee_131,50,29,Associate,Marketing,5,104165.53
+EMP132,Employee_132,60,36,Bachelor,HR,4,128221.3
+EMP133,Employee_133,48,22,Bachelor,Finance,5,114478.91
+EMP134,Employee_134,65,38,High School,HR,7,122147.06
+EMP135,Employee_135,34,14,PhD,Finance,6,138138.27
+EMP136,Employee_136,53,28,Bachelor,IT,4,111420.4
+EMP137,Employee_137,55,35,Bachelor,IT,5,143868.2
+EMP138,Employee_138,33,12,Master,IT,3,101008.66
+EMP139,Employee_139,51,31,Bachelor,Operations,8,122672.43
+EMP140,Employee_140,30,6,Master,Sales,3,89541.78
+EMP141,Employee_141,50,21,Bachelor,IT,0,102535.8
+EMP142,Employee_142,55,27,High School,IT,6,113983.45
+EMP143,Employee_143,26,1,Bachelor,Sales,6,69359.37
+EMP144,Employee_144,25,5,Bachelor,IT,3,80290.55
+EMP145,Employee_145,47,27,Bachelor,IT,2,112309.11
+EMP146,Employee_146,48,27,High School,Operations,7,103209.31
+EMP147,Employee_147,47,19,High School,HR,4,73426.26
+EMP148,Employee_148,51,29,Associate,Marketing,6,112488.38
+EMP149,Employee_149,30,10,Associate,Operations,3,66928.56
+EMP150,Employee_150,51,27,Bachelor,HR,3,107713.51
+EMP151,Employee_151,50,24,Associate,IT,7,107757.36
+EMP152,Employee_152,63,38,Bachelor,IT,7,150181.95
+EMP153,Employee_153,52,32,Bachelor,Sales,1,114463.2
+EMP154,Employee_154,24,0,Bachelor,Operations,1,50001.06
+EMP155,Employee_155,50,26,Master,Sales,2,126797.14
+EMP156,Employee_156,37,12,Bachelor,IT,2,81106.68
+EMP157,Employee_157,62,40,Master,Sales,0,152230.57
+EMP158,Employee_158,26,2,Bachelor,Operations,2,59745.74
+EMP159,Employee_159,64,38,Associate,Marketing,5,121481.22
+EMP160,Employee_160,29,5,PhD,Operations,7,101234.17
+EMP161,Employee_161,31,7,High School,Sales,5,50381.06
+EMP162,Employee_162,50,26,High School,Marketing,4,91896.65
+EMP163,Employee_163,37,8,Master,Marketing,3,90571.62
+EMP164,Employee_164,65,36,High School,HR,2,110780.94
+EMP165,Employee_165,54,32,Master,IT,3,144509.5
+EMP166,Employee_166,43,23,Bachelor,Marketing,6,106110.41
+EMP167,Employee_167,38,14,PhD,HR,0,112908.48
+EMP168,Employee_168,59,31,Bachelor,Operations,6,125986.22
+EMP169,Employee_169,51,31,Bachelor,Operations,0,108659.82
+EMP170,Employee_170,45,23,PhD,Sales,1,140116.65
+EMP171,Employee_171,63,40,Associate,IT,3,137782.41
+EMP172,Employee_172,31,11,PhD,HR,0,104546.14
+EMP173,Employee_173,58,38,High School,IT,8,138311.17
+EMP174,Employee_174,28,1,Bachelor,Marketing,5,62162.83
+EMP175,Employee_175,23,2,Associate,Sales,0,46699.7
+EMP176,Employee_176,63,36,Bachelor,Operations,0,127784.21
+EMP177,Employee_177,42,16,High School,Finance,5,99666.47
+EMP178,Employee_178,30,1,Master,Operations,3,74926.77
+EMP179,Employee_179,30,1,Master,Operations,3,77674.54
+EMP180,Employee_180,48,27,PhD,HR,5,143956.41
+EMP181,Employee_181,47,22,High School,Operations,6,84791.92
+EMP182,Employee_182,61,36,Bachelor,HR,8,134831.33
+EMP183,Employee_183,53,31,Bachelor,HR,4,119622.0
+EMP184,Employee_184,53,32,Associate,Marketing,8,119210.44
+EMP185,Employee_185,20,0,Associate,HR,3,47655.28
+EMP186,Employee_186,43,18,Bachelor,Marketing,1,89229.6
+EMP187,Employee_187,25,1,Bachelor,Marketing,2,55489.57
+EMP188,Employee_188,53,25,Bachelor,Marketing,0,110303.21
+EMP189,Employee_189,51,31,Bachelor,HR,5,124826.74
+EMP190,Employee_190,31,5,High School,Finance,5,64328.28
+EMP191,Employee_191,55,31,High School,Marketing,0,110594.25
+EMP192,Employee_192,27,3,High School,Finance,2,57564.47
+EMP193,Employee_193,31,10,PhD,Finance,4,126423.91
+EMP194,Employee_194,38,16,High School,IT,2,79576.74
+EMP195,Employee_195,63,37,High School,Marketing,2,119618.8
+EMP196,Employee_196,48,23,Associate,IT,2,100357.11
+EMP197,Employee_197,25,4,Master,Marketing,4,85289.81
+EMP198,Employee_198,58,33,PhD,Sales,4,158902.19
+EMP199,Employee_199,26,5,Master,Finance,3,86057.19
+EMP200,Employee_200,42,21,Bachelor,Finance,0,112710.8
+EMP201,Employee_201,31,10,Bachelor,Operations,4,76272.77
+EMP202,Employee_202,37,15,High School,Sales,4,77754.83
+EMP203,Employee_203,53,32,PhD,Operations,3,158133.99
+EMP204,Employee_204,31,8,Master,Sales,5,103645.05
+EMP205,Employee_205,33,5,Bachelor,IT,3,75306.79
+EMP206,Employee_206,40,15,Master,IT,6,112026.01
+EMP207,Employee_207,48,28,Bachelor,Finance,6,127382.28
+EMP208,Employee_208,29,2,Bachelor,IT,1,65313.22
+EMP209,Employee_209,45,19,PhD,Finance,2,136453.18
+EMP210,Employee_210,64,35,PhD,HR,0,155144.38
+EMP211,Employee_211,40,18,Bachelor,Finance,7,111239.9
+EMP212,Employee_212,45,25,Bachelor,Sales,8,127207.63
+EMP213,Employee_213,26,2,High School,Sales,3,50081.99
+EMP214,Employee_214,41,18,Bachelor,Finance,5,98877.56
+EMP215,Employee_215,48,19,High School,Sales,8,105367.55
+EMP216,Employee_216,58,31,Bachelor,Finance,5,139284.17
+EMP217,Employee_217,26,6,PhD,Operations,8,122411.74
+EMP218,Employee_218,69,40,Bachelor,IT,3,138713.4
+EMP219,Employee_219,52,32,Bachelor,Operations,7,126390.87
+EMP220,Employee_220,62,39,Associate,Marketing,8,138372.01
+EMP221,Employee_221,65,38,High School,HR,3,118181.96
+EMP222,Employee_222,41,17,Bachelor,IT,4,101534.69
+EMP223,Employee_223,60,39,High School,Finance,7,127501.95
+EMP224,Employee_224,25,0,High School,IT,5,43937.8
+EMP225,Employee_225,34,10,Bachelor,IT,6,96587.6
+EMP226,Employee_226,48,27,Master,Marketing,2,135476.65
+EMP227,Employee_227,46,24,Bachelor,Finance,6,121466.74
+EMP228,Employee_228,50,22,High School,Marketing,7,101452.14
+EMP229,Employee_229,56,30,Bachelor,Operations,5,115383.86
+EMP230,Employee_230,55,29,Bachelor,Finance,8,131027.87
+EMP231,Employee_231,59,34,Bachelor,Marketing,5,124988.6
+EMP232,Employee_232,33,6,Bachelor,IT,8,79750.4
+EMP233,Employee_233,38,15,Associate,Sales,3,85113.48
+EMP234,Employee_234,52,25,Bachelor,HR,7,106188.24
+EMP235,Employee_235,24,1,Bachelor,Operations,3,70698.72
+EMP236,Employee_236,27,0,Master,Sales,1,75800.35
+EMP237,Employee_237,39,11,Bachelor,Finance,8,104422.64
+EMP238,Employee_238,26,4,Bachelor,IT,4,76449.7
+EMP239,Employee_239,58,36,Bachelor,Operations,3,135571.35
+EMP240,Employee_240,52,31,Bachelor,Sales,1,116160.0
+EMP241,Employee_241,37,8,Master,IT,0,98234.67
+EMP242,Employee_242,62,40,Bachelor,HR,6,139704.69
+EMP243,Employee_243,56,34,Bachelor,Sales,5,138546.33
+EMP244,Employee_244,42,18,Bachelor,IT,1,90302.18
+EMP245,Employee_245,39,15,Bachelor,Operations,7,94402.92
+EMP246,Employee_246,23,2,Bachelor,Finance,3,74226.19
+EMP247,Employee_247,48,19,Master,IT,7,120403.82
+EMP248,Employee_248,48,23,Bachelor,Sales,6,113565.59
+EMP249,Employee_249,56,32,Bachelor,HR,4,127698.03
+EMP250,Employee_250,48,23,PhD,Finance,7,153019.24
+EMP251,Employee_251,30,10,High School,IT,8,81809.27
+EMP252,Employee_252,31,7,High School,IT,4,59362.88
+EMP253,Employee_253,63,35,Associate,Marketing,4,131547.22
+EMP254,Employee_254,66,37,PhD,Finance,1,179423.0
+EMP255,Employee_255,60,39,High School,Marketing,4,132625.59
+EMP256,Employee_256,39,19,High School,Sales,2,86360.3
+EMP257,Employee_257,63,34,High School,Marketing,6,118953.07
+EMP258,Employee_258,52,24,High School,IT,4,102964.66
+EMP259,Employee_259,63,34,High School,HR,7,112817.76
+EMP260,Employee_260,52,24,Bachelor,Operations,0,92910.83
+EMP261,Employee_261,56,28,Bachelor,Sales,2,118237.0
+EMP262,Employee_262,42,17,Associate,Marketing,2,78222.48
+EMP263,Employee_263,44,17,Associate,HR,8,80491.69
+EMP264,Employee_264,21,1,High School,HR,4,46181.47
+EMP265,Employee_265,63,34,Associate,Sales,8,125604.46
+EMP266,Employee_266,38,15,Bachelor,Operations,8,100138.52
+EMP267,Employee_267,60,40,Bachelor,Marketing,0,131055.3
+EMP268,Employee_268,62,35,High School,Sales,1,111145.86
+EMP269,Employee_269,52,32,Bachelor,Sales,4,132751.48
+EMP270,Employee_270,25,3,Associate,IT,3,61899.21
+EMP271,Employee_271,55,32,Master,Finance,8,148613.36
+EMP272,Employee_272,40,13,Bachelor,IT,6,96288.8
+EMP273,Employee_273,45,20,Bachelor,IT,5,114906.19
+EMP274,Employee_274,48,19,Associate,Operations,6,87607.11
+EMP275,Employee_275,33,7,PhD,Finance,0,116990.29
+EMP276,Employee_276,33,6,High School,Finance,0,57753.07
+EMP277,Employee_277,23,2,High School,IT,7,58816.08
+EMP278,Employee_278,45,16,Associate,HR,1,78949.18
+EMP279,Employee_279,59,32,High School,IT,8,122096.16
+EMP280,Employee_280,33,11,PhD,IT,6,132446.35
+EMP281,Employee_281,47,21,Master,Marketing,5,121626.51
+EMP282,Employee_282,43,21,Associate,HR,0,93093.7
+EMP283,Employee_283,55,29,Bachelor,Marketing,0,105175.43
+EMP284,Employee_284,58,37,PhD,IT,1,169414.03
+EMP285,Employee_285,66,37,Master,IT,5,151077.33
+EMP286,Employee_286,32,7,Bachelor,HR,5,66418.75
+EMP287,Employee_287,48,26,PhD,Marketing,1,138464.08
+EMP288,Employee_288,48,26,PhD,Marketing,0,142838.63
+EMP289,Employee_289,61,33,Bachelor,Finance,4,138131.5
+EMP290,Employee_290,46,20,High School,Finance,4,98137.28
+EMP291,Employee_291,53,29,Bachelor,Sales,1,110884.7
+EMP292,Employee_292,61,32,Master,IT,5,144878.88
+EMP293,Employee_293,53,27,Associate,HR,8,101178.53
+EMP294,Employee_294,60,32,Master,Sales,1,142179.41
+EMP295,Employee_295,24,4,High School,Marketing,1,45148.66
+EMP296,Employee_296,44,18,High School,HR,2,72931.44
+EMP297,Employee_297,28,3,Associate,Operations,6,60801.53
+EMP298,Employee_298,63,34,High School,Sales,5,114421.86
+EMP299,Employee_299,44,16,PhD,HR,7,130969.39
+EMP300,Employee_300,47,27,Master,Marketing,7,142480.4
+EMP301,Employee_301,52,29,Master,Marketing,5,136448.56
+EMP302,Employee_302,56,28,Bachelor,Finance,2,128508.05
+EMP303,Employee_303,28,5,Associate,HR,2,42632.9
+EMP304,Employee_304,63,34,Bachelor,HR,0,115854.74
+EMP305,Employee_305,62,40,Bachelor,Marketing,6,144924.5
+EMP306,Employee_306,64,36,Bachelor,Finance,4,137735.17
+EMP307,Employee_307,44,23,Associate,Sales,3,98538.25
+EMP308,Employee_308,51,28,Bachelor,Marketing,3,120799.7
+EMP309,Employee_309,55,30,Bachelor,IT,3,115102.2
+EMP310,Employee_310,55,34,PhD,Marketing,5,159554.64
+EMP311,Employee_311,59,32,Master,HR,7,140424.07
+EMP312,Employee_312,47,20,Bachelor,Marketing,7,107802.1
+EMP313,Employee_313,51,31,Bachelor,Marketing,4,126690.4
+EMP314,Employee_314,44,22,Bachelor,IT,5,112054.45
+EMP315,Employee_315,61,32,High School,Finance,3,120807.56
+EMP316,Employee_316,30,2,Master,IT,8,95517.4
+EMP317,Employee_317,41,17,Master,IT,7,117427.71
+EMP318,Employee_318,49,24,Bachelor,HR,0,94957.07
+EMP319,Employee_319,53,30,Associate,HR,1,100657.47
+EMP320,Employee_320,31,2,Associate,Operations,8,59997.44
+EMP321,Employee_321,60,39,Bachelor,Finance,7,150208.63
+EMP322,Employee_322,50,23,High School,HR,2,82031.21
+EMP323,Employee_323,56,31,Master,Marketing,7,144488.51
+EMP324,Employee_324,45,21,High School,IT,0,87788.75
+EMP325,Employee_325,50,22,Associate,Operations,3,90573.31
+EMP326,Employee_326,21,1,PhD,Marketing,2,86294.65
+EMP327,Employee_327,50,26,Bachelor,Sales,5,116482.46
+EMP328,Employee_328,26,1,Associate,IT,6,56149.98
+EMP329,Employee_329,49,25,Associate,Finance,3,114415.41
+EMP330,Employee_330,41,16,High School,Finance,6,89456.39
+EMP331,Employee_331,64,39,Bachelor,Sales,8,142018.84
+EMP332,Employee_332,58,32,High School,IT,1,110192.28
+EMP333,Employee_333,31,8,Bachelor,HR,2,75353.5
+EMP334,Employee_334,65,38,PhD,Operations,4,173154.08
+EMP335,Employee_335,54,28,High School,Finance,2,110099.59
+EMP336,Employee_336,53,25,Master,HR,7,118869.52
+EMP337,Employee_337,60,34,PhD,IT,7,181608.0
+EMP338,Employee_338,46,24,High School,Operations,7,93391.86
+EMP339,Employee_339,45,23,Master,IT,8,137668.92
+EMP340,Employee_340,39,12,Bachelor,Sales,3,83873.19
+EMP341,Employee_341,30,6,PhD,Sales,4,114187.54
+EMP342,Employee_342,58,35,Bachelor,IT,4,142534.37
+EMP343,Employee_343,46,19,Bachelor,Marketing,7,106740.69
+EMP344,Employee_344,25,0,Bachelor,IT,6,72779.27
+EMP345,Employee_345,28,7,Master,HR,8,90507.81
+EMP346,Employee_346,38,15,Bachelor,Sales,7,95330.17
+EMP347,Employee_347,36,13,Bachelor,Operations,1,81191.49
+EMP348,Employee_348,36,11,Master,Marketing,3,94800.43
+EMP349,Employee_349,47,22,Associate,Finance,5,118836.02
+EMP350,Employee_350,34,14,High School,IT,1,69538.21
+EMP351,Employee_351,54,27,High School,IT,6,113010.43
+EMP352,Employee_352,58,33,Associate,IT,2,121585.98
+EMP353,Employee_353,23,1,Associate,IT,2,56149.36
+EMP354,Employee_354,59,31,PhD,HR,1,155899.43
+EMP355,Employee_355,43,22,High School,HR,7,90991.89
+EMP356,Employee_356,48,21,Bachelor,HR,5,96325.47
+EMP357,Employee_357,53,24,High School,IT,0,94458.65
+EMP358,Employee_358,43,21,Master,Finance,0,121084.11
+EMP359,Employee_359,45,21,PhD,Sales,6,145516.42
+EMP360,Employee_360,30,5,Bachelor,HR,7,74565.37
+EMP361,Employee_361,43,14,Master,Operations,4,97704.56
+EMP362,Employee_362,61,36,High School,Operations,4,121976.68
+EMP363,Employee_363,55,32,Master,IT,3,142225.5
+EMP364,Employee_364,29,7,Associate,Sales,5,70718.07
+EMP365,Employee_365,27,4,PhD,Marketing,5,108585.15
+EMP366,Employee_366,58,38,High School,Marketing,2,120836.94
+EMP367,Employee_367,26,3,Bachelor,HR,8,67454.46
+EMP368,Employee_368,25,5,Master,Finance,6,96557.01
+EMP369,Employee_369,51,31,Associate,HR,0,100655.03
+EMP370,Employee_370,58,29,High School,Finance,6,124825.86
+EMP371,Employee_371,59,34,High School,Marketing,4,109670.67
+EMP372,Employee_372,63,39,Associate,Marketing,4,125403.78
+EMP373,Employee_373,38,15,Bachelor,Finance,1,92684.26
+EMP374,Employee_374,34,12,High School,Sales,3,71178.77
+EMP375,Employee_375,49,29,Associate,IT,5,107876.47
+EMP376,Employee_376,43,18,High School,IT,6,83232.2
+EMP377,Employee_377,37,16,Master,Sales,4,108695.23
+EMP378,Employee_378,45,18,High School,HR,8,76561.12
+EMP379,Employee_379,56,27,Associate,IT,2,100968.64
+EMP380,Employee_380,49,25,High School,IT,0,88598.66
+EMP381,Employee_381,62,36,Bachelor,IT,3,132266.94
+EMP382,Employee_382,54,25,Master,Operations,8,133656.23
+EMP383,Employee_383,43,22,Associate,Marketing,3,98278.54
+EMP384,Employee_384,35,8,High School,Operations,1,65095.0
+EMP385,Employee_385,32,11,Master,Marketing,4,107411.81
+EMP386,Employee_386,23,0,Master,Finance,2,86931.56
+EMP387,Employee_387,20,0,High School,HR,8,52138.39
+EMP388,Employee_388,57,33,Master,Marketing,3,141155.51
+EMP389,Employee_389,59,31,PhD,IT,5,167099.32
+EMP390,Employee_390,44,24,High School,Operations,1,97218.02
+EMP391,Employee_391,67,39,Master,Sales,5,159356.06
+EMP392,Employee_392,27,0,Bachelor,HR,2,58766.19
+EMP393,Employee_393,40,15,Bachelor,Operations,8,90328.24
+EMP394,Employee_394,64,38,High School,Sales,1,116168.81
+EMP395,Employee_395,26,4,High School,Marketing,8,61560.35
+EMP396,Employee_396,41,21,Master,IT,4,123749.66
+EMP397,Employee_397,52,28,PhD,Finance,7,163400.33
+EMP398,Employee_398,23,2,Bachelor,Finance,1,82536.89
+EMP399,Employee_399,35,11,Bachelor,IT,5,90362.97
+EMP400,Employee_400,52,25,Bachelor,IT,2,110786.37
+EMP401,Employee_401,43,15,Bachelor,Sales,4,93758.09
+EMP402,Employee_402,57,36,Associate,IT,7,132627.13
+EMP403,Employee_403,43,21,High School,Marketing,0,82939.01
+EMP404,Employee_404,50,28,Master,Operations,4,122031.41
+EMP405,Employee_405,33,13,Associate,Operations,2,78459.73
+EMP406,Employee_406,54,27,Master,HR,3,130244.15
+EMP407,Employee_407,29,4,Associate,Operations,1,59851.6
+EMP408,Employee_408,56,29,High School,IT,8,116627.16
+EMP409,Employee_409,32,4,High School,IT,2,59312.41
+EMP410,Employee_410,35,11,Bachelor,Marketing,1,74168.87
+EMP411,Employee_411,37,15,PhD,HR,8,131164.5
+EMP412,Employee_412,49,25,High School,HR,6,95258.94
+EMP413,Employee_413,49,25,Master,Marketing,5,125197.97
+EMP414,Employee_414,44,20,Bachelor,IT,0,104323.72
+EMP415,Employee_415,60,38,Master,IT,4,161517.25
+EMP416,Employee_416,64,35,Associate,Finance,2,128303.04
+EMP417,Employee_417,55,32,Master,Sales,0,138191.91
+EMP418,Employee_418,57,29,Master,Marketing,3,127341.41
+EMP419,Employee_419,65,36,Associate,HR,1,119715.92
+EMP420,Employee_420,50,22,High School,Finance,1,91005.93
+EMP421,Employee_421,30,9,Master,IT,2,92472.87
+EMP422,Employee_422,31,4,PhD,IT,7,113811.58
+EMP423,Employee_423,62,35,High School,Sales,7,128072.58
+EMP424,Employee_424,59,33,Bachelor,HR,6,130569.74
+EMP425,Employee_425,57,30,PhD,IT,5,162475.88
+EMP426,Employee_426,31,9,Master,Marketing,8,103865.07
+EMP427,Employee_427,43,18,PhD,Marketing,3,122054.71
+EMP428,Employee_428,51,31,Master,Marketing,0,128403.4
+EMP429,Employee_429,26,0,Bachelor,IT,7,67005.25
+EMP430,Employee_430,24,4,Associate,IT,6,73261.06
+EMP431,Employee_431,31,3,Associate,IT,6,68273.27
+EMP432,Employee_432,35,15,Bachelor,IT,2,93923.26
+EMP433,Employee_433,43,23,Bachelor,Marketing,3,106908.68
+EMP434,Employee_434,41,15,Associate,Sales,8,96841.7
+EMP435,Employee_435,22,1,Master,Sales,5,80649.1
+EMP436,Employee_436,51,27,Bachelor,Sales,4,110429.66
+EMP437,Employee_437,58,31,Bachelor,Finance,2,135435.98
+EMP438,Employee_438,53,26,Bachelor,Marketing,8,119909.2
+EMP439,Employee_439,41,19,Bachelor,HR,4,98768.36
+EMP440,Employee_440,49,23,High School,Finance,4,101776.18
+EMP441,Employee_441,33,11,Associate,Finance,3,77306.55
+EMP442,Employee_442,59,34,High School,IT,3,119514.11
+EMP443,Employee_443,57,32,High School,HR,0,99050.88
+EMP444,Employee_444,54,32,Bachelor,Operations,6,126924.71
+EMP445,Employee_445,62,36,Bachelor,IT,8,152082.85
+EMP446,Employee_446,33,11,High School,IT,2,64506.49
+EMP447,Employee_447,29,2,Master,Finance,1,86929.59
+EMP448,Employee_448,29,0,Associate,Sales,2,45905.02
+EMP449,Employee_449,55,32,PhD,Marketing,0,141047.27
+EMP450,Employee_450,59,39,PhD,Marketing,5,175255.17
+EMP451,Employee_451,32,9,High School,IT,6,72155.11
+EMP452,Employee_452,54,28,Bachelor,Marketing,1,115617.61
+EMP453,Employee_453,35,12,High School,HR,7,68412.3
+EMP454,Employee_454,36,11,Bachelor,Sales,5,79055.0
+EMP455,Employee_455,58,30,Bachelor,Marketing,3,115387.84
+EMP456,Employee_456,21,1,Associate,IT,4,64584.79
+EMP457,Employee_457,58,34,Bachelor,IT,7,134316.86
+EMP458,Employee_458,48,22,Associate,IT,2,104916.13
+EMP459,Employee_459,36,16,High School,HR,2,75249.92
+EMP460,Employee_460,48,25,Bachelor,HR,3,102911.1
+EMP461,Employee_461,32,7,Associate,Marketing,0,55354.6
+EMP462,Employee_462,49,28,Bachelor,Finance,8,138239.56
+EMP463,Employee_463,54,25,Bachelor,HR,7,109295.44
+EMP464,Employee_464,33,9,PhD,IT,7,115771.75
+EMP465,Employee_465,54,25,High School,IT,5,105311.58
+EMP466,Employee_466,53,33,Bachelor,Operations,6,130086.32
+EMP467,Employee_467,65,40,Bachelor,IT,5,153188.53
+EMP468,Employee_468,31,6,Associate,Marketing,8,70747.97
+EMP469,Employee_469,26,3,PhD,Sales,2,98254.27
+EMP470,Employee_470,37,10,Bachelor,Marketing,2,84348.39
+EMP471,Employee_471,51,28,Bachelor,Operations,2,118834.95
+EMP472,Employee_472,62,35,Master,HR,2,139166.03
+EMP473,Employee_473,51,24,PhD,Operations,8,148301.61
+EMP474,Employee_474,44,20,PhD,IT,3,132883.64
+EMP475,Employee_475,58,35,Bachelor,IT,6,135962.37
+EMP476,Employee_476,30,9,Bachelor,Marketing,8,88803.85
+EMP477,Employee_477,58,36,High School,Operations,6,116213.6
+EMP478,Employee_478,30,8,High School,Sales,8,62715.81
+EMP479,Employee_479,46,23,Bachelor,IT,2,126479.39
+EMP480,Employee_480,57,34,High School,HR,3,100182.97
+EMP481,Employee_481,63,34,Bachelor,Operations,7,142783.76
+EMP482,Employee_482,59,35,Associate,HR,5,115962.88
+EMP483,Employee_483,40,17,Associate,Sales,4,86577.19
+EMP484,Employee_484,67,38,Master,Sales,3,149138.61
+EMP485,Employee_485,58,31,PhD,Finance,7,176414.19
+EMP486,Employee_486,48,23,High School,HR,0,73801.13
+EMP487,Employee_487,47,22,Bachelor,Finance,8,111798.35
+EMP488,Employee_488,58,31,Master,IT,0,145050.86
+EMP489,Employee_489,62,36,High School,Operations,7,116480.14
+EMP490,Employee_490,40,11,Master,Finance,3,110230.44
+EMP491,Employee_491,41,12,Associate,Operations,8,73572.72
+EMP492,Employee_492,49,22,Associate,IT,4,103542.11
+EMP493,Employee_493,45,24,PhD,Operations,2,147417.73
+EMP494,Employee_494,62,34,Associate,Finance,8,132364.39
+EMP495,Employee_495,60,40,Bachelor,IT,8,142332.79
+EMP496,Employee_496,56,29,Master,IT,3,145943.97
+EMP497,Employee_497,39,16,High School,Sales,3,83131.22
+EMP498,Employee_498,42,19,Bachelor,Marketing,7,101132.14
+EMP499,Employee_499,48,24,PhD,Sales,1,140410.24
+EMP500,Employee_500,48,21,High School,IT,8,93446.74
